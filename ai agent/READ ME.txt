@@ -1,0 +1,4 @@
+glm-5.3-flash:cloud dosent realy work
+quen2.5:3b is fastest best for easy tasks 
+llama3.2:3b is almost as fast as quen2.5:3b but is about 1 second slower
+and llama3.1:latest is very its good for complicated tasks
